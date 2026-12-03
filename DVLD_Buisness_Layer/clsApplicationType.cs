@@ -9,7 +9,7 @@ using System.Diagnostics.Eventing.Reader;
 
 namespace DVLD_Buisness_Layer
 {
-    internal class clsApplicationType
+    public class clsApplicationType
     {
         public enum enMode { AddNew = 0, Update = 1 };
         public enMode Mode = enMode.AddNew;
